@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import CopyButton from "./CopyButton";
 import ConfirmModal from "./ConfrimModel";
 
-const API_BASE = process.env.REACT_APP_API_BASE_URL || "http://localhost:3000";
+const API_BASE = process.env.REACT_APP_API_URL || "http://localhost:3000";
 
 export default function LinkTable({ links, onDelete }) {
   const [selectedCode, setSelectedCode] = useState(null);

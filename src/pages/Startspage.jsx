@@ -15,7 +15,7 @@ export default function StatsPage() {
       setLoading(true);
       try {
         const res = await fetch(
-          `${process.env.REACT_APP_API_BASE_URL || "http://localhost:3000"}/api/links/${code}`
+          `${process.env.REACT_APP_API_URL || "http://localhost:3000"}/api/links/${code}`
         );
         if (!res.ok) throw new Error("Not found");
         const j = await res.json();

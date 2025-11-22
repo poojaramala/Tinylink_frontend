@@ -8,7 +8,7 @@ export default function Header() {
 
   const navItems = [
     { label: "Dashboard", to: "/" },
-    { label: "Health", to: `${process.env.REACT_APP_API_BASE_URL}/healthz`, external: true },
+    { label: "Health", to: `${process.env.REACT_APP_API_URL}/healthz`, external: true },
   ];
 
   return (

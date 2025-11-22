@@ -22,7 +22,7 @@ export default function Dashboard() {
 
     setLinks((prev) => prev.filter((l) => l.code !== code));
 
-    const API_BASE = process.env.REACT_APP_API_BASE_URL || "http://localhost:3000";
+    const API_BASE = process.env.REACT_APP_API_URL || "http://localhost:3000";
     fetch(`${API_BASE}/api/links/${code}`, { method: "DELETE" }).catch(() =>
       alert("Delete failed on server")
     );
