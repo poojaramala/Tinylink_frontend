@@ -45,11 +45,11 @@ export default function CreateLinkForm({ onCreated }) {
       transition={{ duration: 0.35 }}
       className="bg-white p-6 sm:p-8 rounded-2xl shadow-lg border border-gray-200 w-full max-w-6xl mx-auto"
     >
-      <h2 className="text-lg sm:text-xl font-semibold mb-4 text-gray-900">Create New Short Link</h2>
+      <h2 className="text-lg sm:text-xl text-[14px] font-semibold  mb-4 text-gray-900">Create New Short Link</h2>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
 
         <div className="md:col-span-2">
-          <label className="text-sm font-medium text-gray-700">Long URL</label>
+          <label className="text-[14px] font-semibold text-gray-700">Long URL</label>
           <input
             className="mt-1 p-3 w-full rounded-lg border bg-white text-black focus:ring-2 focus:ring-blue-500 outline-none"
             value={originalUrl}
@@ -59,7 +59,7 @@ export default function CreateLinkForm({ onCreated }) {
         </div>
 
         <div>
-          <label className="text-sm font-medium text-gray-700">Custom Code (optional)</label>
+          <label className="text-[14px] font-semibold text-gray-700">Custom Code</label>
           <input
             className="mt-1 p-3 w-full rounded-lg border bg-white text-black focus:ring-2 focus:ring-blue-500 outline-none"
             value={code}
